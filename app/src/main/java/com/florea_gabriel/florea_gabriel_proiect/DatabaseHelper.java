@@ -7,7 +7,9 @@ import android.database.sqlite.SQLiteDatabase;
 import android.database.sqlite.SQLiteOpenHelper;
 
 import java.util.ArrayList;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Map;
 
 public class DatabaseHelper extends SQLiteOpenHelper {
 
@@ -126,6 +128,26 @@ public class DatabaseHelper extends SQLiteOpenHelper {
         int rows = db.delete(TABLE_LOCATIONS, COL_ID + "=?", new String[]{String.valueOf(id)});
         db.close();
         return rows > 0;
+    }
+
+    /** Returnează toate categoriile existente în DB, cu numărul corespunzător, ordonate descrescător. */
+    public Map<String, Integer> getCategoryCounts() {
+        Map<String, Integer> counts = new LinkedHashMap<>();
+        SQLiteDatabase db = this.getReadableDatabase();
+        Cursor cursor = db.rawQuery(
+                "SELECT " + COL_CATEGORY + ", COUNT(*) AS cnt FROM " + TABLE_LOCATIONS +
+                        " GROUP BY " + COL_CATEGORY + " ORDER BY cnt DESC", null);
+        if (cursor.moveToFirst()) {
+            do {
+                String cat = cursor.getString(0);
+                int cnt = cursor.getInt(1);
+                if (cat == null || cat.isEmpty()) cat = "Altele";
+                counts.put(cat, cnt);
+            } while (cursor.moveToNext());
+        }
+        cursor.close();
+        db.close();
+        return counts;
     }
 
     public int getLocationCountByCategory(String category) {
