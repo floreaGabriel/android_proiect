@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Programări Medicale"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#1A237E"
+            android:layout_marginBottom="16dp"
+            android:contentDescription="Titlu pagina Programări Medicale" />
+
+        <CalendarView
+            android:id="@+id/calendarView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:contentDescription="Calendar pentru selectarea datei programării" />
+
+        <TextView
+            android:id="@+id/tvSelectedDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Data selectată: -"
+            android:textSize="16sp"
+            android:textColor="#424242"
+            android:layout_marginBottom="16dp" />
+
+        <androidx.cardview.widget.CardView
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardElevation="2dp"
+            app:cardCornerRadius="8dp"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ora programării"
+                    android:textSize="16sp"
+                    android:textColor="#212121"
+                    android:layout_marginBottom="8dp" />
+
+                <TimePicker
+                    android:id="@+id/timePicker"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:timePickerMode="spinner"
+                    android:contentDescription="Selector oră programare" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Tipul consultației"
+                    android:textSize="16sp"
+                    android:textColor="#212121"
+                    android:layout_marginBottom="4dp"
+                    android:layout_marginTop="16dp" />
+
+                <Spinner
+                    android:id="@+id/spinnerConsultation"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:contentDescription="Selector tip consultație" />
+
+                <EditText
+                    android:id="@+id/etAppointmentNote"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Notă suplimentară (opțional)"
+                    android:inputType="textMultiLine"
+                    android:lines="3"
+                    android:layout_marginTop="12dp"
+                    android:contentDescription="Câmp text notă suplimentară pentru programare" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <Button
+            android:id="@+id/btnSaveAppointment"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Salvează Programarea"
+            android:backgroundTint="#E64A19"
+            android:layout_marginBottom="16dp"
+            android:contentDescription="Buton salvare programare medicală" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Programări Salvate"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1A237E"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvAppointments"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nu există programări salvate."
+            android:textSize="14sp"
+            android:textColor="#424242"
+            android:padding="12dp"
+            android:background="#FFFFFF"
+            android:lineSpacingExtra="6dp" />
+
+    </LinearLayout>
+</ScrollView>

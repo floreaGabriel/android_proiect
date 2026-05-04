@@ -1,0 +1,23 @@
+[
+  {
+    "title": "TalkBack (Android)",
+    "description": "Cititor de ecran integrat în Android; activare din Setări → Accesibilitate.",
+    "category": "Aplicatii",
+    "url": "https://support.google.com/accessibility/android/answer/6283677",
+    "rating": 4.5
+  },
+  {
+    "title": "Be My Eyes",
+    "description": "Aplicație care conectează persoane nevăzătoare cu voluntari sau asistență AI.",
+    "category": "Comunicare",
+    "url": "https://www.bemyeyes.com",
+    "rating": 4.7
+  },
+  {
+    "title": "NVDA",
+    "description": "Cititor de ecran gratuit pentru Windows.",
+    "category": "Aplicatii",
+    "url": "https://www.nvaccess.org",
+    "rating": 5
+  }
+]

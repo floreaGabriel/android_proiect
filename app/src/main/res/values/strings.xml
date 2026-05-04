@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">AsistViz</string>
+    <!--
+        După ce urci proiectul pe GitHub, deschide fișierul data/resources.json în browser prin Raw
+        și lipește URL-ul complet aici (ex.: https://raw.githubusercontent.com/USER/REPO/main/data/resources.json).
+        Lasă gol dacă vrei doar fallback-ul de demo (jsonplaceholder).
+    -->
+    <string name="remote_resources_json_url" translatable="false"></string>
+</resources>

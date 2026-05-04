@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1A237E"
+    android:id="@+id/main">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:id="@+id/tvAppTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="AsistViz"
+            android:textColor="#FFFFFF"
+            android:textSize="40sp"
+            android:textStyle="bold"
+            android:layout_marginTop="32dp"
+            android:contentDescription="Titlu aplicație: AsistViz - Asistent pentru persoane nevăzătoare" />
+
+        <TextView
+            android:id="@+id/tvSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Asistent pentru persoane nevăzătoare"
+            android:textColor="#B3E5FC"
+            android:textSize="16sp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="40dp"
+            android:gravity="center"
+            android:contentDescription="" />
+
+        <Button
+            android:id="@+id/btnLocations"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:text="📍 Locații Accesibile"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#0288D1"
+            android:layout_marginBottom="16dp"
+            android:contentDescription="Buton Locații Accesibile. Deschide harta cu locații utile pentru persoane nevăzătoare." />
+
+        <Button
+            android:id="@+id/btnResources"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:text="📚 Resurse și Aplicații"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#00897B"
+            android:layout_marginBottom="16dp"
+            android:contentDescription="Buton Resurse și Aplicații. Deschide lista de resurse utile descărcată online." />
+
+        <Button
+            android:id="@+id/btnStats"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:text="📊 Statistici"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#7B1FA2"
+            android:layout_marginBottom="16dp"
+            android:contentDescription="Buton Statistici. Afișează grafice cu statistici despre locațiile salvate." />
+
+        <Button
+            android:id="@+id/btnCalendar"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:text="📅 Programări"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#E64A19"
+            android:layout_marginBottom="16dp"
+            android:contentDescription="Buton Programări. Deschide calendarul pentru programarea consultațiilor." />
+
+        <Button
+            android:id="@+id/btnSettings"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:text="⚙️ Setări"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#455A64"
+            android:layout_marginBottom="32dp"
+            android:contentDescription="Buton Setări. Configurează preferințele aplicației." />
+
+        <TextView
+            android:id="@+id/tvWelcome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bun venit!"
+            android:textColor="#B3E5FC"
+            android:textSize="14sp"
+            android:layout_marginBottom="16dp" />
+
+    </LinearLayout>
+</ScrollView>
