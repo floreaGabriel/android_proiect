@@ -50,12 +50,12 @@
             android:id="@+id/btnResources"
             android:layout_width="match_parent"
             android:layout_height="72dp"
-            android:text="📚 Resurse și Aplicații"
+            android:text="📚 Resurse"
             android:textSize="18sp"
             android:textColor="#FFFFFF"
             android:backgroundTint="#00897B"
             android:layout_marginBottom="16dp"
-            android:contentDescription="Buton Resurse și Aplicații. Deschide lista de resurse utile descărcată online." />
+            android:contentDescription="Buton Resurse. Deschide ghiduri și linkuri web utile; la selectare se deschide browserul." />
 
         <Button
             android:id="@+id/btnStats"

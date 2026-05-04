@@ -1,5 +1,7 @@
 package com.florea_gabriel.florea_gabriel_proiect;
 
+import android.content.Intent;
+import android.net.Uri;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
@@ -57,7 +59,7 @@ public class ResourcesActivity extends AppCompatActivity {
         setContentView(R.layout.activity_resources);
 
         if (getSupportActionBar() != null) {
-            getSupportActionBar().setTitle("Resurse Utile");
+            getSupportActionBar().setTitle("Resurse");
             getSupportActionBar().setDisplayHomeAsUpEnabled(true);
         }
 
@@ -82,7 +84,16 @@ public class ResourcesActivity extends AppCompatActivity {
 
         listViewResources.setOnItemClickListener((parent, view, position, id) -> {
             ResourceItem item = filteredResources.get(position);
-            Toast.makeText(this, item.getTitle() + ": " + item.getDescription(), Toast.LENGTH_LONG).show();
+            String url = item.getUrl() != null ? item.getUrl().trim() : "";
+            if (!url.isEmpty()) {
+                try {
+                    startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url)));
+                } catch (Exception e) {
+                    Toast.makeText(this, "Nu se poate deschide pagina web.", Toast.LENGTH_SHORT).show();
+                }
+            } else {
+                Toast.makeText(this, item.getTitle() + ": " + item.getDescription(), Toast.LENGTH_LONG).show();
+            }
         });
 
         loadResources();
@@ -222,18 +233,19 @@ public class ResourcesActivity extends AppCompatActivity {
 
     private List<ResourceItem> parseJsonPlaceholderPosts(String json) throws Exception {
         List<ResourceItem> list = new ArrayList<>();
-        String[] categories = {"Aplicatii", "Educatie", "Navigare", "Comunicare", "Sanatate"};
+        String[] categories = {"Ghiduri web", "Căutări utile", "Sănătate", "Educație", "Legislație"};
         JSONArray array = new JSONArray(json);
         for (int i = 0; i < array.length(); i++) {
             JSONObject obj = array.getJSONObject(i);
-            String title = obj.optString("title", "Resursa " + (i + 1));
+            String title = obj.optString("title", "Resursă " + (i + 1));
             String body = obj.optString("body", "");
             if (title.length() > 50) title = title.substring(0, 50) + "...";
+            String searchUrl = "https://www.google.com/search?q=" + Uri.encode(title);
             ResourceItem item = new ResourceItem(
                     title,
                     body.replace("\n", " "),
                     categories[i % categories.length],
-                    "",
+                    searchUrl,
                     3.5f + (i % 3) * 0.5f
             );
             list.add(item);
@@ -243,14 +255,11 @@ public class ResourcesActivity extends AppCompatActivity {
 
     private void loadDefaultResources() {
         allResources.clear();
-        allResources.add(new ResourceItem("NVDA Screen Reader", "Cititor de ecran gratuit pentru Windows.", "Aplicatii", "https://www.nvaccess.org", 5.0f));
-        allResources.add(new ResourceItem("JAWS", "Software profesional de citire a ecranului.", "Aplicatii", "https://www.freedomscientific.com", 4.5f));
-        allResources.add(new ResourceItem("TalkBack Android", "Serviciu de accesibilitate integrat in Android.", "Aplicatii", "https://support.google.com/accessibility/android", 4.5f));
-        allResources.add(new ResourceItem("Seeing AI", "Aplicatie Microsoft care descrie lumea din jur.", "Aplicatii", "https://www.microsoft.com/en-us/ai/seeing-ai", 4.8f));
-        allResources.add(new ResourceItem("Be My Eyes", "Conecteaza nevazatori cu voluntari si AI.", "Comunicare", "https://www.bemyeyes.com", 4.7f));
-        allResources.add(new ResourceItem("Braille Display", "Afisaje Braille care convertesc textul digital in puncte tactile.", "Hardware", "https://www.afb.org", 4.0f));
-        allResources.add(new ResourceItem("Biblioteca Braille", "Biblioteca Nationala Braille din Romania.", "Educatie", "https://www.braille.ro", 4.2f));
-        allResources.add(new ResourceItem("Google Maps Accesibilitate", "Functii speciale de navigare audio.", "Navigare", "https://maps.google.com", 4.3f));
+        allResources.add(new ResourceItem("Ghid accesibilitate Android (Google)", "Pagini oficiale Google despre accesibilitate pe telefon.", "Ghiduri web", "https://support.google.com/accessibility/android", 4.8f));
+        allResources.add(new ResourceItem("Căutare: drepturi dizabilități România", "Rezultate despre legislație și sprijin social.", "Căutări utile", "https://www.google.com/search?q=drepturi+persoane+cu+dizabilit%C4%83%C8%9Bi+Rom%C3%A2nia", 4.5f));
+        allResources.add(new ResourceItem("OMS — vedere și orbire", "Date și recomandări internaționale.", "Sănătate", "https://www.who.int/news-room/fact-sheets/detail/blindness-and-vision-impairment", 4.7f));
+        allResources.add(new ResourceItem("UE — strategie egalitate dizabilități", "Documente ale Comisiei Europene.", "Legislație și standarde", "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/union-equality-strategy-rights-persons-disabilities-2021-2030_en", 4.3f));
+        allResources.add(new ResourceItem("Căutare: educație incluzivă România", "Materiale despre școli și adaptări.", "Educație", "https://www.google.com/search?q=educa%C8%9Bie+incluziv%C4%83+nev%C4%83z%C4%83tori+Rom%C3%A2nia", 4.2f));
 
         filteredResources.clear();
         filteredResources.addAll(allResources);

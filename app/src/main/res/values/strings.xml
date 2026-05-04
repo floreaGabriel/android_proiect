@@ -1,9 +1,5 @@
 <resources>
     <string name="app_name">AsistViz</string>
-    <!--
-        După ce urci proiectul pe GitHub, deschide fișierul data/resources.json în browser prin Raw
-        și lipește URL-ul complet aici (ex.: https://raw.githubusercontent.com/USER/REPO/main/data/resources.json).
-        Lasă gol dacă vrei doar fallback-ul de demo (jsonplaceholder).
-    -->
-    <string name="remote_resources_json_url" translatable="false"></string>
+    <!-- JSON Resurse: link Raw (nu /blob/) de pe GitHub -->
+    <string name="remote_resources_json_url" translatable="false">https://raw.githubusercontent.com/floreaGabriel/android_proiect/main/data/resources.json</string>
 </resources>

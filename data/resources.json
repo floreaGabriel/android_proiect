@@ -1,23 +1,51 @@
 [
   {
-    "title": "TalkBack (Android)",
-    "description": "Cititor de ecran integrat în Android; activare din Setări → Accesibilitate.",
-    "category": "Aplicatii",
-    "url": "https://support.google.com/accessibility/android/answer/6283677",
+    "title": "Ghid accesibilitate Android (Google)",
+    "description": "Pagini oficiale Google: cum activezi cititorul de ecran, mărești textul și folosești gesturi de accesibilitate.",
+    "category": "Ghiduri web",
+    "url": "https://support.google.com/accessibility/android",
+    "rating": 4.8
+  },
+  {
+    "title": "Căutare: drepturi persoane cu dizabilități România",
+    "description": "Rezultate Google despre legislație, asistență și protecție socială (poți filtra apoi rezultatele).",
+    "category": "Căutări utile",
+    "url": "https://www.google.com/search?q=drepturi+persoane+cu+dizabilit%C4%83%C8%9Bi+Rom%C3%A2nia",
     "rating": 4.5
   },
   {
-    "title": "Be My Eyes",
-    "description": "Aplicație care conectează persoane nevăzătoare cu voluntari sau asistență AI.",
-    "category": "Comunicare",
-    "url": "https://www.bemyeyes.com",
+    "title": "Căutare: transport accesibil România",
+    "description": "Informații despre curse accesibile, reducere transport și ghiduri locale.",
+    "category": "Căutări utile",
+    "url": "https://www.google.com/search?q=transport+accesibil+persoane+cu+dizabilit%C4%83%C8%9Bi+Rom%C3%A2nia",
+    "rating": 4.4
+  },
+  {
+    "title": "OMS — orbire și deficiențe de vedere",
+    "description": "Fișe oficiale OMS: date, prevenție și îngrijire la nivel global.",
+    "category": "Sănătate",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/blindness-and-vision-impairment",
     "rating": 4.7
   },
   {
-    "title": "NVDA",
-    "description": "Cititor de ecran gratuit pentru Windows.",
-    "category": "Aplicatii",
-    "url": "https://www.nvaccess.org",
-    "rating": 5
+    "title": "Uniunea Europeană — accesibilitate",
+    "description": "Context UE despre accesibilitatea produselor și serviciilor digitale.",
+    "category": "Legislație și standarde",
+    "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/union-equality-strategy-rights-persons-disabilities-2021-2030_en",
+    "rating": 4.3
+  },
+  {
+    "title": "Căutare: educație incluzivă nevăzători România",
+    "description": "Materiale despre școli, adaptări didactice și sprijin pentru elevi.",
+    "category": "Educație",
+    "url": "https://www.google.com/search?q=educa%C8%9Bie+incluziv%C4%83+nev%C4%83z%C4%83tori+Rom%C3%A2nia",
+    "rating": 4.2
+  },
+  {
+    "title": "Căutare: voluntariat asistență vizuală",
+    "description": "Proiecte și organizații care oferă sprijin la distanță sau ghidaj.",
+    "category": "Comunitate",
+    "url": "https://www.google.com/search?q=voluntariat+asisten%C8%9B%C4%83+nev%C4%83z%C4%83tori",
+    "rating": 4.1
   }
 ]

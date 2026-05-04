@@ -15,11 +15,11 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Resurse Utile"
+            android:text="Resurse"
             android:textColor="#FFFFFF"
             android:textSize="22sp"
             android:textStyle="bold"
-            android:contentDescription="Titlu pagina Resurse Utile" />
+            android:contentDescription="Titlu pagină Resurse" />
 
         <EditText
             android:id="@+id/etSearch"
@@ -58,7 +58,7 @@
         android:layout_weight="1"
         android:divider="#E0E0E0"
         android:dividerHeight="1dp"
-        android:contentDescription="Lista de resurse utile pentru persoane nevăzătoare" />
+        android:contentDescription="Lista de resurse web; tap deschide linkul în browser" />
 
     <Button
         android:id="@+id/btnRefresh"

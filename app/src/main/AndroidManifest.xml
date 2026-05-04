@@ -47,7 +47,7 @@
         <activity
             android:name=".ResourcesActivity"
             android:exported="false"
-            android:label="Resurse Utile"
+            android:label="Resurse"
             android:parentActivityName=".MainActivity" />
 
         <activity

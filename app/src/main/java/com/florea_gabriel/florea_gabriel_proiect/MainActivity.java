@@ -70,7 +70,7 @@ public class MainActivity extends AppCompatActivity {
         });
 
         btnResources.setOnClickListener(v -> {
-            speak("Deschid lista de resurse utile.");
+            speak("Deschid resursele: ghiduri și pagini web utile.");
             startActivity(new Intent(this, ResourcesActivity.class));
         });
 
